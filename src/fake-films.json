@@ -1,0 +1,890 @@
+[
+  {
+    "id": "gold200",
+    "name": "Gold 200",
+    "iso": 200,
+    "kind": "color",
+    "blurb": "Warm, golden everyday colour",
+    "color": "#e8a317",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.08,
+      "saturation": 1.15,
+      "warmth": 0.35,
+      "tint": 0.0,
+      "fade": 0.04,
+      "rolloff": 0.3,
+      "shadows": [
+        0.01,
+        0.0,
+        -0.02
+      ],
+      "highlights": [
+        0.05,
+        0.03,
+        -0.03
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.3,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "portrait400",
+    "name": "Portrait 400",
+    "iso": 400,
+    "kind": "color",
+    "blurb": "Soft contrast and gentle skin tones",
+    "color": "#d97757",
+    "look": {
+      "exposure": 0.15,
+      "contrast": 0.9,
+      "saturation": 0.88,
+      "warmth": 0.18,
+      "tint": 0.0,
+      "fade": 0.06,
+      "rolloff": 0.6,
+      "shadows": [
+        0.0,
+        0.01,
+        0.02
+      ],
+      "highlights": [
+        0.03,
+        0.01,
+        -0.01
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.28,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "verde400",
+    "name": "Verde 400",
+    "iso": 400,
+    "kind": "color",
+    "blurb": "Cool greens and magenta shadows",
+    "color": "#3f8f5a",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.05,
+      "saturation": 1.05,
+      "warmth": -0.1,
+      "tint": -0.12,
+      "fade": 0.05,
+      "rolloff": 0.3,
+      "shadows": [
+        0.03,
+        -0.01,
+        0.04
+      ],
+      "highlights": [
+        -0.01,
+        0.03,
+        0.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.35,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "cine800t",
+    "name": "Cine 800T",
+    "iso": 800,
+    "kind": "color",
+    "blurb": "Tungsten film: teal night, red glow",
+    "color": "#2f5fa8",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.12,
+      "saturation": 1.0,
+      "warmth": -0.45,
+      "tint": 0.0,
+      "fade": 0.05,
+      "rolloff": 0.3,
+      "shadows": [
+        -0.03,
+        0.02,
+        0.06
+      ],
+      "highlights": [
+        0.06,
+        0.02,
+        -0.02
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.4,
+      "grainSize": 1.7,
+      "halation": 0.55,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "pastel160",
+    "name": "Pastel 160",
+    "iso": 160,
+    "kind": "color",
+    "blurb": "Airy, faded and light",
+    "color": "#e7a1b0",
+    "look": {
+      "exposure": 0.35,
+      "contrast": 0.78,
+      "saturation": 0.75,
+      "warmth": 0.0,
+      "tint": 0.0,
+      "fade": 0.14,
+      "rolloff": 0.8,
+      "shadows": [
+        0.02,
+        0.03,
+        0.05
+      ],
+      "highlights": [
+        0.02,
+        0.0,
+        0.02
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.18,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "ultra100",
+    "name": "Ultra 100",
+    "iso": 100,
+    "kind": "color",
+    "blurb": "Punchy colour with fine grain",
+    "color": "#d4382c",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.18,
+      "saturation": 1.35,
+      "warmth": 0.1,
+      "tint": 0.0,
+      "fade": 0.0,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.15,
+      "grainSize": 1.1,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.0
+    }
+  },
+  {
+    "id": "peach200",
+    "name": "Peach 200",
+    "iso": 200,
+    "kind": "color",
+    "blurb": "Pink highlights and warm skin",
+    "color": "#f4a381",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 0.95,
+      "saturation": 0.95,
+      "warmth": 0.22,
+      "tint": 0.12,
+      "fade": 0.07,
+      "rolloff": 0.3,
+      "shadows": [
+        0.02,
+        0.0,
+        0.02
+      ],
+      "highlights": [
+        0.06,
+        0.01,
+        0.01
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.25,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "disposable",
+    "name": "Disposable 400",
+    "iso": 400,
+    "kind": "color",
+    "blurb": "Flash, green shadows, hard edges",
+    "color": "#f2c230",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.22,
+      "saturation": 1.12,
+      "warmth": 0.05,
+      "tint": 0.0,
+      "fade": 0.03,
+      "rolloff": 0.3,
+      "shadows": [
+        -0.02,
+        0.04,
+        0.0
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.45,
+      "grainSize": 1.8,
+      "halation": 0.1,
+      "vignette": 0.55,
+      "soften": 0.35
+    }
+  },
+  {
+    "id": "expired98",
+    "name": "Expired '98",
+    "iso": 400,
+    "kind": "color",
+    "blurb": "Out of date: faded with a colour cast",
+    "color": "#a0522d",
+    "look": {
+      "exposure": 0.1,
+      "contrast": 0.9,
+      "saturation": 0.8,
+      "warmth": 0.3,
+      "tint": 0.2,
+      "fade": 0.16,
+      "rolloff": 0.3,
+      "shadows": [
+        0.06,
+        0.0,
+        0.03
+      ],
+      "highlights": [
+        0.05,
+        0.04,
+        -0.05
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.6,
+      "grainSize": 2.0,
+      "halation": 0.1,
+      "vignette": 0.4,
+      "soften": 0.3
+    }
+  },
+  {
+    "id": "golden",
+    "name": "Golden Hour",
+    "iso": 200,
+    "kind": "color",
+    "blurb": "Sunset warmth all day long",
+    "color": "#f39c12",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.04,
+      "saturation": 1.1,
+      "warmth": 0.65,
+      "tint": 0.0,
+      "fade": 0.04,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        0.07,
+        0.04,
+        -0.04
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.25,
+      "grainSize": 1.4,
+      "halation": 0.25,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "seaside200",
+    "name": "Seaside 200",
+    "iso": 200,
+    "kind": "color",
+    "blurb": "Cool cyan water, clean whites",
+    "color": "#2bb3c0",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.02,
+      "saturation": 1.05,
+      "warmth": -0.3,
+      "tint": -0.05,
+      "fade": 0.05,
+      "rolloff": 0.3,
+      "shadows": [
+        -0.02,
+        0.02,
+        0.05
+      ],
+      "highlights": [
+        0.0,
+        0.02,
+        0.03
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.22,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "lomo",
+    "name": "Lomo 100",
+    "iso": 100,
+    "kind": "color",
+    "blurb": "Saturated, dark corners, bold",
+    "color": "#8e44ad",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.28,
+      "saturation": 1.45,
+      "warmth": 0.1,
+      "tint": 0.0,
+      "fade": 0.0,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.3,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.85,
+      "soften": 0.2
+    }
+  },
+  {
+    "id": "slide50",
+    "name": "Slide 50",
+    "iso": 50,
+    "kind": "slide",
+    "blurb": "Deep blacks and rich colour",
+    "color": "#1e8449",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.35,
+      "saturation": 1.5,
+      "warmth": 0.05,
+      "tint": 0.0,
+      "fade": 0.0,
+      "rolloff": 0.1,
+      "shadows": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.1,
+      "grainSize": 1.0,
+      "halation": 0.1,
+      "vignette": 0.25,
+      "soften": 0.0
+    }
+  },
+  {
+    "id": "chrome64",
+    "name": "Chrome 64",
+    "iso": 64,
+    "kind": "slide",
+    "blurb": "Crisp, cool slide with strong reds",
+    "color": "#c0392b",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.25,
+      "saturation": 1.25,
+      "warmth": -0.15,
+      "tint": 0.05,
+      "fade": 0.0,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        0.02,
+        0.0,
+        0.02
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.12,
+      "grainSize": 1.1,
+      "halation": 0.1,
+      "vignette": 0.2,
+      "soften": 0.0
+    }
+  },
+  {
+    "id": "cross100",
+    "name": "Cross 100",
+    "iso": 100,
+    "kind": "slide",
+    "blurb": "Cross-processed: yellow light, blue shade",
+    "color": "#c7d11e",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.35,
+      "saturation": 1.3,
+      "warmth": 0.0,
+      "tint": -0.1,
+      "fade": 0.02,
+      "rolloff": 0.3,
+      "shadows": [
+        -0.04,
+        0.0,
+        0.09
+      ],
+      "highlights": [
+        0.06,
+        0.07,
+        -0.08
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.3,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.35,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "mono100",
+    "name": "Mono 100",
+    "iso": 100,
+    "kind": "mono",
+    "blurb": "Smooth black and white, fine grain",
+    "color": "#bdbdbd",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.08,
+      "saturation": 1.0,
+      "warmth": 0.0,
+      "tint": 0.0,
+      "fade": 0.0,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.3,
+        0.59,
+        0.11
+      ],
+      "grain": 0.18,
+      "grainSize": 1.1,
+      "halation": 0.0,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "silver400",
+    "name": "Silver 400",
+    "iso": 400,
+    "kind": "mono",
+    "blurb": "Classic street black and white",
+    "color": "#7f8c8d",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 1.2,
+      "saturation": 1.0,
+      "warmth": 0.0,
+      "tint": 0.0,
+      "fade": 0.0,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.35,
+        0.55,
+        0.1
+      ],
+      "grain": 0.45,
+      "grainSize": 1.6,
+      "halation": 0.0,
+      "vignette": 0.3,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "noir3200",
+    "name": "Noir 3200",
+    "iso": 3200,
+    "kind": "mono",
+    "blurb": "Hard contrast, heavy grain",
+    "color": "#2c2c2c",
+    "look": {
+      "exposure": -0.1,
+      "contrast": 1.5,
+      "saturation": 1.0,
+      "warmth": 0.0,
+      "tint": 0.0,
+      "fade": 0.0,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.45,
+        0.45,
+        0.1
+      ],
+      "grain": 0.8,
+      "grainSize": 2.3,
+      "halation": 0.0,
+      "vignette": 0.5,
+      "soften": 0.2
+    }
+  },
+  {
+    "id": "soft125",
+    "name": "Soft 125",
+    "iso": 125,
+    "kind": "mono",
+    "blurb": "Gentle grey with a warm paper tone",
+    "color": "#c8b89a",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 0.85,
+      "saturation": 1.0,
+      "warmth": 0.0,
+      "tint": 0.0,
+      "fade": 0.08,
+      "rolloff": 0.3,
+      "shadows": [
+        0.02,
+        0.01,
+        0.0
+      ],
+      "highlights": [
+        0.03,
+        0.015,
+        -0.01
+      ],
+      "mono": [
+        0.3,
+        0.59,
+        0.11
+      ],
+      "grain": 0.25,
+      "grainSize": 1.4,
+      "halation": 0.0,
+      "vignette": 0.2,
+      "soften": 0.1
+    }
+  },
+  {
+    "id": "sepia",
+    "name": "Sepia 1920",
+    "iso": 100,
+    "kind": "mono",
+    "blurb": "Old brown photographs",
+    "color": "#8b5a2b",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 0.95,
+      "saturation": 1.0,
+      "warmth": 0.0,
+      "tint": 0.0,
+      "fade": 0.1,
+      "rolloff": 0.3,
+      "shadows": [
+        0.07,
+        0.03,
+        -0.02
+      ],
+      "highlights": [
+        0.08,
+        0.04,
+        -0.03
+      ],
+      "mono": [
+        0.3,
+        0.59,
+        0.11
+      ],
+      "grain": 0.45,
+      "grainSize": 1.8,
+      "halation": 0.0,
+      "vignette": 0.6,
+      "soften": 0.3
+    }
+  },
+  {
+    "id": "instant",
+    "name": "Instant",
+    "iso": 640,
+    "kind": "instant",
+    "blurb": "Soft instant print, cyan shadows",
+    "color": "#f5f0e1",
+    "look": {
+      "exposure": 0.2,
+      "contrast": 0.85,
+      "saturation": 0.85,
+      "warmth": 0.12,
+      "tint": 0.0,
+      "fade": 0.12,
+      "rolloff": 0.7,
+      "shadows": [
+        -0.02,
+        0.03,
+        0.05
+      ],
+      "highlights": [
+        0.04,
+        0.02,
+        -0.02
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.15,
+      "grainSize": 1.4,
+      "halation": 0.1,
+      "vignette": 0.35,
+      "soften": 0.35
+    }
+  },
+  {
+    "id": "instantmono",
+    "name": "Instant Mono",
+    "iso": 640,
+    "kind": "instant",
+    "blurb": "Black and white instant print",
+    "color": "#e0e0e0",
+    "look": {
+      "exposure": 0.15,
+      "contrast": 0.9,
+      "saturation": 1.0,
+      "warmth": 0.0,
+      "tint": 0.0,
+      "fade": 0.12,
+      "rolloff": 0.7,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.3,
+        0.59,
+        0.11
+      ],
+      "grain": 0.15,
+      "grainSize": 1.4,
+      "halation": 0.0,
+      "vignette": 0.35,
+      "soften": 0.35
+    }
+  },
+  {
+    "id": "ccd2004",
+    "name": "CCD 2004",
+    "iso": 100,
+    "kind": "digital",
+    "blurb": "Early digital camera with flash",
+    "color": "#5dade2",
+    "look": {
+      "exposure": 0.2,
+      "contrast": 1.12,
+      "saturation": 1.1,
+      "warmth": -0.12,
+      "tint": 0.0,
+      "fade": 0.0,
+      "rolloff": 0.0,
+      "shadows": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highlights": [
+        -0.01,
+        0.01,
+        0.04
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.12,
+      "grainSize": 1.0,
+      "halation": 0.0,
+      "vignette": 0.1,
+      "soften": 0.0
+    }
+  },
+  {
+    "id": "camcorder",
+    "name": "Camcorder 90",
+    "iso": 100,
+    "kind": "digital",
+    "blurb": "Washed out home-video look",
+    "color": "#34495e",
+    "look": {
+      "exposure": 0.0,
+      "contrast": 0.88,
+      "saturation": 0.7,
+      "warmth": 0.05,
+      "tint": 0.05,
+      "fade": 0.1,
+      "rolloff": 0.3,
+      "shadows": [
+        0.0,
+        0.02,
+        0.04
+      ],
+      "highlights": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mono": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grain": 0.35,
+      "grainSize": 1.5,
+      "halation": 0.0,
+      "vignette": 0.2,
+      "soften": 0.55
+    }
+  }
+]
