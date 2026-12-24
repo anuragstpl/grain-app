@@ -8,9 +8,9 @@
   <string>Grain saves your developed photos to Photos.</string>
   <key>NSPhotoLibraryUsageDescription</key>
   <string>Grain saves your developed photos into a Grain album, and opens photos you choose to develop.</string>
-  <!-- AdMob app ID for Grain (iOS) -->
+  <!-- AdMob app ID: Google's sample ID until an iOS AdMob app exists for Grain -->
   <key>GADApplicationIdentifier</key>
-  <string>ca-app-pub-8720815874378650~6578471195</string>
+  <string>ca-app-pub-3940256099942544~1458002511</string>
   <key>SKAdNetworkItems</key>
   <array>
     <dict>

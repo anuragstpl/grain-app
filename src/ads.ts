@@ -10,8 +10,9 @@ const TEST = {
 };
 
 const LIVE = {
-  android: "ca-app-pub-8720815874378650/6267480001",
-  ios: "ca-app-pub-8720815874378650/4003957941",
+  android: "ca-app-pub-8720815874378650/2678250052",
+  // No iOS AdMob app yet: iOS builds show Google's test banner until one is set up.
+  ios: "ca-app-pub-3940256099942544/2435281174",
 };
 
 // Tauri sets TAURI_ENV_DEBUG=true for `tauri dev` and `tauri build --debug`.
