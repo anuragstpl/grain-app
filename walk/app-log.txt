@@ -1,0 +1,600 @@
+2026-12-25 06:05:32.228 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[11813]: [pageID=9, frameID=4294967297, resourceID=461] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:32.228 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[11813]: [pageID=9, frameID=4294967297, resourceID=461 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:32.228 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[11813] 0x1110680e0 - [resourceLoader=0x112007000, frameLoader=0x1111dc100, frame=0x1110575a0, webPageID=9, frameID=4294967297, resourceID=461] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-25 06:05:32.228 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[11813] [schemeHandler=2, webPageID=9, frameID=4294967297, taskID=461] WebURLSchemeTaskProxy::startLoading
+2026-12-25 06:05:32.229 Df Grain[11792:a3e3] [com.apple.WebKit:Scrolling] WebContent[11813] WebPage::restorePageState with matching minimumLayoutSize; historyItem.shouldRestoreScrollPosition 1, scrollPosition.y 0
+2026-12-25 06:05:32.232 A  Grain[11792:a37a] (TCC) TCCAccessRequest() IPC
+2026-12-25 06:05:32.233 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a4e18 - [pageProxyID=8, webPageID=9, PID=11813] WebPageProxy::didSameDocumentNavigationForFrameViaJS: frameID=4294967297, isMainFrame=1, type=3
+2026-12-25 06:05:32.243 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[11813] [schemeHandler=2, webPageID=9, frameID=4294967297, taskID=461] WebURLSchemeTaskProxy::didComplete
+2026-12-25 06:05:32.243 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[11813]: [pageID=9, frameID=4294967297, resourceID=461 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:32.253 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[11813]: [pageID=9, frameID=4294967297, resourceID=557] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:32.253 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[11813]: [pageID=9, frameID=4294967297, resourceID=557 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:32.253 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[11813] 0x1110680e0 - [resourceLoader=0x112014000, frameLoader=0x1111dc100, frame=0x1110575a0, webPageID=9, frameID=4294967297, resourceID=557] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-25 06:05:32.253 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[11813] [schemeHandler=2, webPageID=9, frameID=4294967297, taskID=557] WebURLSchemeTaskProxy::startLoading
+2026-12-25 06:05:32.295 A  Grain[11792:a37a] (TCC) TCCAccessRequest() IPC
+2026-12-25 06:05:32.296 A  Grain[11792:a37a] (TCC) tcc_send_request_authorization() IPC
+2026-12-25 06:05:32.296 Df Grain[11792:a541] [com.apple.xpc:connection] [0x134c42bc0] activating connection: mach=true listener=false peer=false name=com.apple.tccd
+2026-12-25 06:05:32.379 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11892] [0x1086f08c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:32.379 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11892] [0x1086f08c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:32.379 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11813] [0x108df0500] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:32.379 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11813] [0x108df0500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:32.379 Df Grain[11792:c2d6] [com.apple.xpc:connection] [0x134c426c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:32.380 Df Grain[11792:c2d6] [com.apple.xpc:connection] [0x134c426c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:32.380 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[14667] [0x104610280] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:32.380 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[14667] [0x104610280] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:41.230 Df Grain[11792:e11b] (AppTrackingTransparency) [ATTrackingManager] trackingAuthorizationStatus API call invoked.
+2026-12-25 06:05:41.231 Df Grain[11792:e11b] (AppTrackingTransparency) [ATTrackingManager] Performing TCC Access Preflight Request.
+2026-12-25 06:05:41.231 Df Grain[11792:e11b] (AppTrackingTransparency) [ATTrackingManager] Returning from trackingAuthorizationStatus - 0
+2026-12-25 06:05:41.236 A  Grain[11792:e64e] (Security) SecKeyCreateWithData
+2026-12-25 06:05:41.236 A  Grain[11792:e64e] (Security) SecKeyCreateEncryptedDataWithParameters
+2026-12-25 06:05:41.237 Df Grain[11792:e11b] [com.apple.CFNetwork:Default] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> resuming, timeouts(60.0, 180.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 06:05:41.241 Df Grain[11792:e64e] [com.apple.network:connection] [C1] event: client:connection_reused @143.158s
+2026-12-25 06:05:41.241 Df Grain[11792:e64e] [com.apple.network:connection] nw_protocol_socket_notify [C1.1.1.1:3] nw_protocol_notification_type_connection_idle is false
+2026-12-25 06:05:41.241 Df Grain[11792:e64e] [com.apple.CFNetwork:Default] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> now using Connection 1
+2026-12-25 06:05:41.241 Df Grain[11792:e64e] [com.apple.CFNetwork:Default] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> sent request, body N 0
+2026-12-25 06:05:41.244 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSwapping] 0x1100c81c0 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled because process swap on navigation is disabled
+2026-12-25 06:05:41.254 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x13ac1de08 - PageConfiguration::delaysWebProcessLaunchUntilFirstLoad() -> false because of associated processPool value
+2026-12-25 06:05:41.254 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1325ec008 - WebProcessPool::createWebPage: Not delaying WebProcess launch
+2026-12-25 06:05:41.254 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e4c40 - [PID=0] WebProcessProxy::constructor:
+2026-12-25 06:05:41.257 Df Grain[11792:a37a] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Bundle/Application/DE382776-EB6D-4F52-B920-D73520ABE975/Grain.app'
+2026-12-25 06:05:41.259 Df Grain[11792:a37a] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 06:05:41.259 Df Grain[11792:e11b] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: E815CE54-983E-4B17-A7EC-46F3B1808D9F])
+2026-12-25 06:05:41.260 Df Grain[11792:a37a] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Data/Application/C3BCB9AD-6BDE-4274-BFF4-52AD594FC8EA/Library/WebKit/com.anuragstpl.grain/WebsiteData/MediaKeys/v1'
+2026-12-25 06:05:41.261 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc0f0 - [PID=0, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-25 06:05:41.276 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=0] WebPageProxy::constructor, site isolation enabled 0
+2026-12-25 06:05:41.279 Df Grain[11792:a37a] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::PlaybackSessionManagerProxy(2839309280)
+2026-12-25 06:05:41.280 Df Grain[11792:a37a] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::VideoPresentationManagerProxy(2839309280)
+2026-12-25 06:05:41.281 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e4c40 - [PID=0] WebProcessProxy::addExistingWebPage: webPage=0x1053a6318, pageProxyID=2713, webPageID=2714
+2026-12-25 06:05:41.282 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSwapping] 0x1100c81c0 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled by client
+2026-12-25 06:05:41.286 Df Grain[11792:a37a] [com.apple.WebKit:Process] Created visibility propagation interaction <_UIVisibilityPropagationInteraction: 0x105070cc0> for process with PID=11815
+2026-12-25 06:05:41.293 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1100dc220 - ApplicationStateTracker::setIsInBackground: 0
+2026-12-25 06:05:41.293 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x139fc7c00 - WKApplicationStateTrackingView: View with page [0x1053a6318, pageProxyID=2713] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 06:05:41.314 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=0] WebPageProxy::updateActivityState: view visibility state changed 0 -> 1
+2026-12-25 06:05:41.315 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=0] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 06:05:41.315 Df Grain[11792:a37a] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 06:05:41.316 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=0] WebPageProxy::updateThrottleState: UIProcess is taking a foreground assertion because the view is visible
+2026-12-25 06:05:41.316 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc480 - [PID=0, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'View is visible'
+2026-12-25 06:05:41.317 Df Grain[11792:a37a] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(2716)::hideContentUntilPendingUpdate
+2026-12-25 06:05:41.317 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132441000 (pageProxyID=2713) -[WKWebView _endLiveResize]
+2026-12-25 06:05:41.398 Df Grain[11792:e11b] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.WebContent([app<com.anuragstpl.grain((null))>:11792])>{vt hash: 71395982}[uuid:E815CE54-983E-4B17-A7EC-46F3B1808D9F]{definition:com.apple.WebKit.WebContent[extension][client]}:18302]
+2026-12-25 06:05:41.411 Df Grain[11792:e11b] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: E815CE54-983E-4B17-A7EC-46F3B1808D9F]) pid: 18302.
+2026-12-25 06:05:41.411 Df Grain[11792:e64e] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 06:05:41.413 Df Grain[11792:a37a] [com.apple.xpc:connection] [0x13ac26e40] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:05:41.490 Df Grain[11792:e64e] [com.apple.xpc:connection] [0x13ac27200] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:05:41.492 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11813] [0x108df0500] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:05:41.492 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11892] [0x1086f08c0] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:05:41.493 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[14667] [0x104610280] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:05:41.672 Df Grain[11792:a37a] (WebKit) WebContent[18302] Installed launch log hook
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e4c40 - [PID=18302] WebProcessProxy::didFinishLaunching:
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e4cd0 - [PID=18302] ProcessThrottler::didConnectToProcess
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e4cd0 - [PID=18302] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=2, backgroundActivities=3)
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e4c40 - [PID=18302] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e4c40 - [PID=18302] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-25 06:05:41.679 Df Grain[11792:e11b] [com.apple.WebKit:ProcessSuspension] 0x1101703c0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Foreground Assertion' for process with PID=18302
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x11014c190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x1100e4c40) state = 1 has connection = 1 XPC endpoint message = 0x105290a00
+2026-12-25 06:05:41.679 Df Grain[11792:a37a] [com.apple.xpc:connection] WebContent[18302] [0x103749f60] invalidated after the last release of the connection object
+2026-12-25 06:05:41.680 Df Grain[11792:e11b] [com.apple.WebKit:ProcessSuspension] 0x1101703c0 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:05:41.690 Df Grain[11792:a37a] [com.apple.xpc:connection] WebContent[18302] [0x10374b190] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:05:41.696 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc0f0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-25 06:05:41.696 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x11014c190 - NetworkProcessProxy::getNetworkProcessConnection: Taking a background assertion because web process pid 18302 (core identifier 9) is requesting a connection
+2026-12-25 06:05:41.696 Df Grain[11792:a37a] [com.apple.WebKit:Process] WebContent[18302] getNetworkProcessConnection: Request connection for core identifier 9
+2026-12-25 06:05:41.718 Df Grain[11792:a37a] [com.apple.WebKit:Loading] WebContent[18302] Received Launch Services database
+2026-12-25 06:05:41.719 Df Grain[11792:a37a] [com.apple.WebKit:Process] WebContent[18302] 0x10f060100 - [sessionID=1] WebProcess::initializeLogForwarding: Debug logging enabled: 0
+2026-12-25 06:05:41.719 Df Grain[11792:a37a] [com.apple.WebKit:Process] WebContent[18302] WebProcess::platformInitializeWebProcess
+2026-12-25 06:05:41.723 Df Grain[11792:a37a] [com.apple.xpc:connection] WebContent[18302] [0x1037505e0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-25 06:05:41.723 Df Grain[11792:a37a] [com.apple.xpc:connection] WebContent[18302] [0x1037505e0] Connection returned listener port: 0x2d0b
+2026-12-25 06:05:41.723 Df Grain[11792:a37a] [com.apple.xpc:connection] WebContent[18302] [0x103750720] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:05:41.723 Df Grain[11792:a37a] [com.apple.xpc:connection] WebContent[18302] [0x106ddc000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x1037505e0.peer[18302].0x106ddc000
+2026-12-25 06:05:41.752 Df Grain[11792:a37a] [com.apple.Accessibility:AXSupportCommon] WebContent[18302] Application accessibility enabled: 0, (
+	0   libAccessibility.dylib              0x0000000192a7d6d4 _AXSApplicationAccessibilitySetEnabled + 80
+	1   WebKit                              0x000000018e85517c _ZN6WebKit10WebProcess28platformInitializeWebProcessERNS_28WebProcessCreationParametersE + 2196
+	2   WebKit                              0x000000018ea4ba0c _ZN6WebKit10WebProcess20initializeWebProcessEONS_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEE + 188
+	3   WebKit                              0x000000018e399bdc _ZN3IPC18handleMessageAsyncIN8Messages10WebProcess20InitializeWebProcessENS_10ConnectionEN6WebKit10WebProcessES6_FvONS5_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEEEEEvRT0_RNS_7DecoderEPT1_MT2_T3_ + 228
+	4   WebKit                              0x000000018ee1a098 _ZN3IPC10Connection15dispatchMessageEN3WTF9UniqueRefINS_7DecoderEEE + 620
+	5   WebKit                              0x000000018ee357e0 _Z<…>
+2026-12-25 06:05:41.752 Df Grain[11792:a37a] [com.apple.Accessibility:AXSupportCommon] WebContent[18302] Stored App AX setting: 0
+2026-12-25 06:05:41.755 Df Grain[11792:a37a] [com.apple.Accessibility:AXSupportCommon] WebContent[18302] AXS AccessibilityEnabled: (app ax: 0), ax settings: 0, cached: 0
+2026-12-25 06:05:41.763 Df Grain[11792:cf3b] [com.apple.xpc:connection] [0x13ac26e40] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:41.816 Df Grain[11792:cf3b] [com.apple.CFNetwork:Default] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> received response, status 200 content K
+2026-12-25 06:05:41.816 Df Grain[11792:cf3b] [com.apple.CFNetwork:Default] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> done using Connection 1
+2026-12-25 06:05:41.816 Df Grain[11792:cf3b] [com.apple.network:connection] [C1] event: client:connection_idle @143.733s
+2026-12-25 06:05:41.816 Df Grain[11792:cf3b] [com.apple.network:connection] nw_protocol_socket_notify [C1.1.1.1:3] nw_protocol_notification_type_connection_idle is true
+2026-12-25 06:05:41.817 Df Grain[11792:cf3b] [com.apple.CFNetwork:Default] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> response ended
+2026-12-25 06:05:41.818 Df Grain[11792:cf3b] [com.apple.CFNetwork:Summary] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> summary for task success {transaction_duration_ms=580, response_status=200, connection=1, reused=1, reused_after_ms=71000, request_start_ms=3, request_duration_ms=0, response_start_ms=578, response_duration_ms=1, request_bytes=1353, request_throughput_kbps=47889, response_bytes=28554, response_throughput_kbps=126350, cache_hit=false}
+2026-12-25 06:05:41.818 Df Grain[11792:cf3b] [com.apple.CFNetwork:Default] Task <CC21F475-07B9-4AB6-ABBF-86BB33FB60A9>.<3> finished successfully
+2026-12-25 06:05:41.819 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc540 - [PID=11892, throttler=0x1100e4710] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:41.821 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[11892] 0x1086a0008 - [webPageID=32] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:41.854 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[11892] 0x1086a0008 - [webPageID=32] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:41.855 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc540 - [PID=11892, throttler=0x1100e4710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:41.858 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::loadData:
+2026-12-25 06:05:41.858 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::loadDataWithNavigation
+2026-12-25 06:05:41.858 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1101381c0 - NavigationState is taking a process network assertion because a page load started
+2026-12-25 06:05:41.858 Df Grain[11792:a37a] [com.apple.WebKit:Process] Taking network activity on WebProcess with PID 18302
+2026-12-25 06:05:41.858 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc1b0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting background activity / 'Page Load'
+2026-12-25 06:05:41.859 Df Grain[11792:e11a] [com.apple.network:path] nw_path_libinfo_path_check [3BFF4249-8EA5-4C55-84D6-04397CA70238 Hostname#d7974ad7:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: satisfied (Path is satisfied), interface: en0
+2026-12-25 06:05:41.881 Df Grain[11792:a3e3] [com.apple.WebKit:Loading] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::loadData: navigationID=3186, shouldTreatAsContinuingLoad=0
+2026-12-25 06:05:41.881 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::load (FrameLoadRequest): frame load started
+2026-12-25 06:05:41.881 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::load (DocumentLoader): frame load started
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::loadWithDocumentLoader: frame load started
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::loadWithDocumentLoader: main frame load started
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]: Memory usage info dump at MainFrameLoadStarted:
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   page_count: 1
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   backforward_cache_page_count: 0
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   document_count: 1
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   javascript_gc_heap_capacity_mb: 0
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   javascript_gc_heap_extra_memory_size_mb: 0
+2026-12-25 06:05:41.882 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   internal_mb: 12
+2026-12-25 06:05:41.883 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   compressed_mb: 0
+2026-12-25 06:05:41.883 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   phys_footprint_mb: 13
+2026-12-25 06:05:41.883 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   resident_size_mb: 117
+2026-12-25 06:05:41.883 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   virtual_size_mb: 418611
+2026-12-25 06:05:41.883 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4564361216 (was 0)
+2026-12-25 06:05:41.883 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, isMainFrame=1] DocumentLoader::attachToFrame
+2026-12-25 06:05:41.886 Df Grain[11792:a3e3] (WebKit) WebContent[18302] networkd_settings_read_from_file_locked initialized networkd settings by reading plist directly
+2026-12-25 06:05:41.886 Df Grain[11792:a3e3] (WebKit) WebContent[18302] networkd_settings_read_from_file_locked initialized networkd settings by reading plist directly
+2026-12-25 06:05:41.894 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::decidePolicyForNavigationAction: frameID=4294967302, isMainFrame=1, navigationID=3186
+2026-12-25 06:05:41.895 Df Grain[11792:a3e3] [com.apple.WebKit:RemoteLayerBuffers] WebContent[18302]: [renderingBackend=11] Created rendering backend for pageProxyID=2713, webPageID=2714
+2026-12-25 06:05:41.895 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] GPUProcessConnection::create - 0x10f293d40
+2026-12-25 06:05:41.898 Df Grain[11792:a37a] [com.apple.WebKit:AppSSO] 0x1100bc0e0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-25 06:05:41.899 A  Grain[11792:a37a] (AppSSO) canPerformAuthorizationWithURL
+2026-12-25 06:05:41.900 A  Grain[11792:a37a] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-25 06:05:41.902 Df Grain[11792:a37a] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-25 06:05:41.903 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1101281e0 - GPUProcessProxy is taking a background assertion because a web process is requesting a connection
+2026-12-25 06:05:41.906 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1101281e0 - GPUProcessProxy::didCreateContextForVisibilityPropagation: webPageProxyID: 2713, pagePID: 2714, contextID: 15
+2026-12-25 06:05:41.908 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x10f293d40 - GPUProcessConnection::didInitialize
+2026-12-25 06:05:41.915 Df Grain[11792:a37a] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(2716)::hideContentUntilPendingUpdate completed
+2026-12-25 06:05:41.916 Df Grain[11792:a37a] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(2716) Unhiding layer tree
+2026-12-25 06:05:41.920 Df Grain[11792:c2d6] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-25 06:05:41.920 Df Grain[11792:a37a] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-25 06:05:41.920 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=4294967302, isMainFrame=1, navigationID=3186, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-25 06:05:41.920 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=4294967302, isMainFrame=1, navigationID=3186, policyAction=Use
+2026-12-25 06:05:41.922 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSwapping] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::decidePolicyForNavigationAction: keep using process 18302 for navigation, reason=Process has not yet committed any provisional loads
+2026-12-25 06:05:41.922 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e4c40 - [PID=18302] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webFrameID=4294967302, webPageID=2714] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:Loading] WebContent[18302] 0x10f029200 - [pageID=2714, frameID=4294967302] PolicyChecker::checkNavigationPolicy: continuing because this policyAction from dispatchDecidePolicyForNavigationAction is Use
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::stopAllLoaders: m_provisionalDocumentLoader=0, m_documentLoader=4564357120
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, isMainFrame=1] DocumentLoader::stopLoading
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4564361216 (was 0)
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::continueLoadAfterNavigationPolicy: Setting provisional document loader (m_provisionalDocumentLoader=4564361216)
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[18302]: [webPageID=2714] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=1, new=1, old=0)
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4564361216)
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::prepareForLoadStart: Starting frame load
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: ProgressTracker::progressStarted: frameID 4294967302, value 0.100000, tracked frames 1, originating frameID 4294967302, isMainLoad 1
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, isMainFrame=1] DocumentLoader::startLoadingMainResource: Starting load
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302] 0x1100ea000 - [pageID=2714, frameID=4294967302, isMainFrame=1] DocumentLoader::startLoadingMainResource: Returning substitute data
+2026-12-25 06:05:41.923 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302] 0x1100ea000 - [pageID=2714, frameID=4294967302, isMainFrame=1] DocumentLoader::startLoadingMainResource callback: Load canceled because of substitute data
+2026-12-25 06:05:41.924 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didStartProvisionalLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 06:05:41.924 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1100e4c40 - [PID=18302] WebProcessProxy::didStartProvisionalLoadForMainFrame:
+2026-12-25 06:05:41.924 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::setDocumentLoader: Setting document loader to 4564361216 (was 4564357120)
+2026-12-25 06:05:41.924 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, isMainFrame=1] DocumentLoader::detachFromFrame
+2026-12-25 06:05:41.924 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, isMainFrame=1] DocumentLoader::stopLoading
+2026-12-25 06:05:41.924 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4564361216)
+2026-12-25 06:05:41.924 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4564361216)
+2026-12-25 06:05:41.926 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[18302]: [webPageID=2714] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=1)
+2026-12-25 06:05:41.926 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[18302]: [webPageID=2714] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=1)
+2026-12-25 06:05:41.927 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[18302]: [webPageID=2714] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=32, new=1, old=1)
+2026-12-25 06:05:41.927 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didCommitLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 06:05:41.932 Df Grain[11792:a37a] [com.apple.WebKit:Loading] beginSafeBrowsingCheck: no threat, completing navigationID=3186
+2026-12-25 06:05:41.960 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=22] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.960 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=22 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.960 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=22] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.960 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=22] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.961 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=22] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.961 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[18302]: [webPageID=2714] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=128, new=129, old=1)
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=23] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=23 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=23] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=23] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=23] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=24] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=24 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=24] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=24] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=24] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=25] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=25 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=25] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=25] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.962 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=25] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=26] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=26 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=26] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=26] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=26] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=27] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=27 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=27] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=27] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=27] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=28] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=28 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=28] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=28] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=28] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=29] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=29 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=29] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=29] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=29] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=30] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=30 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:41.963 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=30] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:41.964 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=30] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:41.964 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=30] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:41.976 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=22] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:41.976 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=22] WebResourceLoader::didReceiveResource
+2026-12-25 06:05:41.976 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=22 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:41.977 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[18302]: [webPageID=2714] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=129)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4564439040 (was 0)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705665, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4564439040 (was 0)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4564439040 (was 0)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4564439040)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4564439040)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705665, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4564439040)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::loadURLIntoChildFrame: frame load started
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::loadURL: frame load started
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::loadWithNavigationAction: frame load started
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::loadWithDocumentLoader: frame load started
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4564443136 (was 0)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705665, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Loading] WebContent[18302]: [pageID=2714, frameID=38654705665] PolicyChecker::checkNavigationPolicy: continuing because this is an initial empty document
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::stopAllLoaders: m_provisionalDocumentLoader=0, m_documentLoader=4564439040
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705665, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4564443136 (was 0)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::continueLoadAfterNavigationPolicy: Setting provisional document loader (m_provisionalDocumentLoader=4564443136)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4564443136)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::prepareForLoadStart: Starting frame load
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: ProgressTracker::progressStarted: frameID 38654705665, value 0.182330, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4564443136 (was 4564439040)
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705665, isMainFrame=0] DocumentLoader::detachFromFrame
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705665, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 06:05:41.999 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4564443136)
+2026-12-25 06:05:42.000 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4564443136)
+2026-12-25 06:05:42.000 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::decidePolicyForNavigationAction: frameID=38654705665, isMainFrame=0, navigationID=0
+2026-12-25 06:05:42.000 Df Grain[11792:a37a] [com.apple.WebKit:AppSSO] 0x1100bc0e0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-25 06:05:42.001 A  Grain[11792:a37a] (AppSSO) canPerformAuthorizationWithURL
+2026-12-25 06:05:42.001 A  Grain[11792:a37a] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-25 06:05:42.001 Df Grain[11792:a37a] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-25 06:05:42.001 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didStartProvisionalLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 06:05:42.001 Df Grain[11792:a37a] [com.apple.WebKit:Loading] beginSafeBrowsingCheck: no threat, completing navigationID=3188
+2026-12-25 06:05:42.001 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didCommitLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 06:05:42.002 Df Grain[11792:cf3b] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-25 06:05:42.002 Df Grain[11792:a37a] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-25 06:05:42.002 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=38654705665, isMainFrame=0, navigationID=3188, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-25 06:05:42.002 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=38654705665, isMainFrame=0, navigationID=3188, policyAction=Use
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: ProgressTracker::progressCompleted: frameID 38654705665, value 0.182330, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705665 isMainFrame=0] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705665, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4564357120 (was 0)
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705666, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4564357120 (was 0)
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4564357120 (was 0)
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4564357120)
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4564357120)
+2026-12-25 06:05:42.014 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didFinishDocumentLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705666, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 06:05:42.014 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didFinishLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4564357120)
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::loadURLIntoChildFrame: frame load started
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::loadURL: frame load started
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::loadWithNavigationAction: frame load started
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::loadWithDocumentLoader: frame load started
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4564369408 (was 0)
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705666, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 06:05:42.014 Df Grain[11792:a3e3] [com.apple.WebKit:Loading] WebContent[18302]: [pageID=2714, frameID=38654705666] PolicyChecker::checkNavigationPolicy: continuing because this is an initial empty document
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::stopAllLoaders: m_provisionalDocumentLoader=0, m_documentLoader=4564357120
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705666, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4564369408 (was 0)
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::continueLoadAfterNavigationPolicy: Setting provisional document loader (m_provisionalDocumentLoader=4564369408)
+2026-12-25 06:05:42.015 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::decidePolicyForNavigationAction: frameID=38654705666, isMainFrame=0, navigationID=0
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4564369408)
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::prepareForLoadStart: Starting frame load
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: ProgressTracker::progressStarted: frameID 38654705666, value 0.182330, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4564369408 (was 4564357120)
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705666, isMainFrame=0] DocumentLoader::detachFromFrame
+2026-12-25 06:05:42.015 Df Grain[11792:a37a] [com.apple.WebKit:AppSSO] 0x1100bc0e0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-25 06:05:42.015 A  Grain[11792:a37a] (AppSSO) canPerformAuthorizationWithURL
+2026-12-25 06:05:42.015 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705666, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 06:05:42.015 A  Grain[11792:a37a] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-25 06:05:42.016 Df Grain[11792:a37a] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4564369408)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4564369408)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: ProgressTracker::progressCompleted: frameID 38654705666, value 0.182330, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=38654705666 isMainFrame=0] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 06:05:42.016 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didStartProvisionalLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=38654705666, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 06:05:42.016 Df Grain[11792:a37a] [com.apple.WebKit:Loading] beginSafeBrowsingCheck: no threat, completing navigationID=3190
+2026-12-25 06:05:42.016 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didCommitLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=28] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=28] WebResourceLoader::didReceiveResource
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=28 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=30] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=30] WebResourceLoader::didReceiveResource
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=30 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webFrameID=38654705665, webPageID=2714] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=29] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=24] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=25] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=26] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=27] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.016 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=29] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=29] WebResourceLoader::didFinishResourceLoad: (length=66887)
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=29 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=24] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=24] WebResourceLoader::didFinishResourceLoad: (length=3118)
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=24 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=25] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=25] WebResourceLoader::didFinishResourceLoad: (length=81094)
+2026-12-25 06:05:42.017 Df Grain[11792:c2d6] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-25 06:05:42.017 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=25 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.017 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didFinishDocumentLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 06:05:42.017 Df Grain[11792:a37a] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-25 06:05:42.017 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=38654705666, isMainFrame=0, navigationID=3190, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-25 06:05:42.017 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=38654705666, isMainFrame=0, navigationID=3190, policyAction=Use
+2026-12-25 06:05:42.017 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didFinishLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 06:05:42.023 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=26] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:05:42.023 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=26] WebResourceLoader::didFinishResourceLoad: (length=3287)
+2026-12-25 06:05:42.023 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=26 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.023 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=27] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:05:42.023 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=27] WebResourceLoader::didFinishResourceLoad: (length=30391)
+2026-12-25 06:05:42.023 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=27 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.063 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=50] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:42.063 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=50 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:42.063 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=50] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:42.063 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=50] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:42.063 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=50] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:42.095 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=51] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:42.095 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=51 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:42.095 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=51] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:42.095 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=51] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:42.095 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=51] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:42.101 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=55] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:42.101 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=55 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:42.101 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=55] WebLoaderStrategy::scheduleLoad: URL will be loaded as data
+2026-12-25 06:05:42.101 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=0, frameID=0, resourceID=0] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:42.101 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didFinishDocumentLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 06:05:42.111 Df Grain[11792:a3e3] [com.apple.CoreAnalytics:client] WebContent[18302] No XPC connection in Simulator
+2026-12-25 06:05:42.112 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=55 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.113 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webFrameID=38654705666, webPageID=2714] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 06:05:42.113 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=23] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.113 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=23] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:05:42.113 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=23] WebResourceLoader::didFinishResourceLoad: (length=10842)
+2026-12-25 06:05:42.113 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=23 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=59] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=59 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=59] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=59] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=59] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[18302]: [webPageID=2714] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=1, new=0, old=1)
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Layout] WebContent[18302]: [pageID=2714, frameID=4294967302, isMainFrame=1] LocalFrameView::fireLayoutRelatedMilestonesIfNeeded: Firing first visually non-empty layout milestone on the main frame
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Layout] WebContent[18302]: [webFrameID=4294967302, webPageID=2714] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstVisuallyNonEmptyLayout)
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Layout] WebContent[18302]: [webFrameID=4294967302, webPageID=2714] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstVisuallyNonEmptyLayoutForFrame
+2026-12-25 06:05:42.118 Df Grain[11792:a3e3] [com.apple.WebKit:Layout] WebContent[18302]: [webFrameID=4294967302, webPageID=2714] WebLocalFrameLoaderClient::completePageTransitionIfNeeded: dispatching didCompletePageTransition
+2026-12-25 06:05:42.129 Df Grain[11792:a3e3] [com.apple.WebKit:Layout] WebContent[18302]: [webFrameID=4294967302, webPageID=2714] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstLayoutForFrame
+2026-12-25 06:05:42.129 Df Grain[11792:a3e3] [com.apple.WebKit:Layout] WebContent[18302]: [webFrameID=4294967302, webPageID=2714] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstLayout)
+2026-12-25 06:05:42.134 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=59] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.134 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=59] WebResourceLoader::didReceiveResource
+2026-12-25 06:05:42.134 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=59 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::setState: main frame load completed
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]: Memory usage info dump at MainFrameLoadCompleted:
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   page_count: 1
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   backforward_cache_page_count: 0
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   document_count: 3
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   javascript_gc_heap_capacity_mb: 7
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   javascript_gc_heap_extra_memory_size_mb: 0
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   internal_mb: 41
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   compressed_mb: 0
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   phys_footprint_mb: 42
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   resident_size_mb: 177
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:PerformanceLogging] WebContent[18302]:   virtual_size_mb: 418713
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: ProgressTracker::progressCompleted: frameID 4294967302, value 0.692393, tracked frames 1, originating frameID 4294967302, isMainLoad 1
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: ProgressTracker::finalProgressComplete: value 0.692393, tracked frames 0, originating frameID 4294967302, isMainLoad 1, isMainLoadProgressing 0
+2026-12-25 06:05:42.136 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714 frameID=4294967302 isMainFrame=1] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 06:05:42.137 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didFinishLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 06:05:42.137 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1101381c0 - NavigationState will release its process network assertion soon because the page load completed
+2026-12-25 06:05:42.139 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc360 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.139 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc420 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.139 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc570 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.140 Df Grain[11792:cf3b] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x134c3a070>
+2026-12-25 06:05:42.140 Df Grain[11792:cf3b] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 06:05:42.140 Df Grain[11792:cf3b] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 06:05:42.140 Df Grain[11792:cf3b] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x13ac85090>
+2026-12-25 06:05:42.140 Df Grain[11792:cf3b] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x13ac85090>
+2026-12-25 06:05:42.141 Df Grain[11792:cf3b] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x132779880>: taskID = 7, taskName = com.google.backgroundPing, creationTime = 659 (elapsed = 0).
+2026-12-25 06:05:42.141 Df Grain[11792:c2d6] [com.apple.CFNetwork:Default] Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 06:05:42.142 Df Grain[11792:c2d6] [com.apple.network:connection] [C2] event: client:connection_reused @143.021s
+2026-12-25 06:05:42.145 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x105338800 - WKApplicationStateTrackingView: View with page [0x1053a7818, pageProxyID=2229] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 06:05:42.146 Df Grain[11792:c2d6] [com.apple.CFNetwork:Default] Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> now using Connection 2
+2026-12-25 06:05:42.147 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132442000 (pageProxyID=2229) -[WKWebView _endLiveResize]
+2026-12-25 06:05:42.147 Df Grain[11792:a3e3] [com.apple.WebKit:Layout] WebContent[18302]: [webFrameID=4294967302, webPageID=2714] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstMeaningfulPaint)
+2026-12-25 06:05:42.147 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x139fc7c00 - WKApplicationStateTrackingView: View with page [0x1053a6318, pageProxyID=2713] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 06:05:42.148 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132441000 (pageProxyID=2713) -[WKWebView _endLiveResize]
+2026-12-25 06:05:42.148 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.149 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.149 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.149 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.149 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.149 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.161 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1100dc220 - ApplicationStateTracker: add observers for scene
+2026-12-25 06:05:42.161 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x139fc7c00 - WKApplicationStateTrackingView: View with page [0x1053a6318, pageProxyID=2713] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 06:05:42.163 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132441000 (pageProxyID=2713) -[WKWebView _endLiveResize]
+2026-12-25 06:05:42.164 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x134c38e40>
+2026-12-25 06:05:42.164 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x13ac85090>
+2026-12-25 06:05:42.164 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x13ac85090>
+2026-12-25 06:05:42.164 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x13277be40>: taskID = 8, taskName = com.google.backgroundPing, creationTime = 659 (elapsed = 0).
+2026-12-25 06:05:42.165 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc690 - [PID=14667, throttler=0x1100e5850] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.165 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc6f0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.166 Df Grain[11792:e11b] [com.apple.CFNetwork:Default] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 06:05:42.167 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.174 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[14667] 0x1045c0008 - [webPageID=2230] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.176 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.185 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132441000 (pageProxyID=2713) -[WKWebView _updateVisibleContentRects:] - scroll view state is non-stable, bailing (shouldDeferGeometryUpdates 0, dynamicViewportUpdateMode 0, resetViewStateAfterTransactionID 2, sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-25 06:05:42.187 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[14667] 0x1045c0008 - [webPageID=2230] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.187 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc360 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.187 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc420 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.187 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc570 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.188 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc750 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.188 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc7b0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.188 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc810 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.188 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc870 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.188 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 06:05:42.190 Df Grain[11792:a37a] [com.apple.xpc:connection] [0x13ac275c0] activating connection: mach=true listener=false peer=false name=com.apple.ScreenTimeAgent
+2026-12-25 06:05:42.190 Df Grain[11792:c2d6] [com.apple.network:connection] [C3] event: client:connection_reused @142.855s
+2026-12-25 06:05:42.191 Df Grain[11792:a37a] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 06:05:42.191 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1053a7818 - [pageProxyID=2229, webPageID=2230, PID=14667] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 06:05:42.191 Df Grain[11792:a37a] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 06:05:42.193 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc8d0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.194 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc930 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.197 Df Grain[11792:c2d6] [com.apple.network:connection] nw_protocol_socket_notify [C3.1.1.1:3] nw_protocol_notification_type_connection_idle is false
+2026-12-25 06:05:42.198 Df Grain[11792:c2d6] [com.apple.CFNetwork:Default] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> now using Connection 3
+2026-12-25 06:05:42.198 Df Grain[11792:c2d6] [com.apple.cfnetwork:h3stream] 0x139f32a18 ID=8 Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> sent request, body N 0
+2026-12-25 06:05:42.200 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc6f0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.200 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.201 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.204 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132441000 (pageProxyID=2713) -[WKWebView _didCommitLayerTree:] - received a commit (2) while deferring visible content rect updates (dynamicViewportUpdateMode 0, resetViewStateAfterTransactionID 2, sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-25 06:05:42.206 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132441000 (pageProxyID=2713) -[WKWebView _updateVisibleContentRects:] - performing first visible content rect update after deferring updates
+2026-12-25 06:05:42.206 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=50] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 06:05:42.208 Df Grain[11792:a37a] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 06:05:42.208 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc690 - [PID=14667, throttler=0x1100e5850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.213 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc750 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.214 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.214 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.216 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=50] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 06:05:42.216 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=50 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.217 Df Grain[11792:e64e] [com.apple.network:path] nw_path_libinfo_path_check [8C93C557-2F85-4AE6-B5CE-4357BA18215E Hostname#4de74e55:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: satisfied (Path is satisfied), interface: en0
+2026-12-25 06:05:42.217 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc7b0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.217 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.219 Df Grain[11792:c2d6] [com.apple.CFNetwork:Default] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> sent request, body N 0
+2026-12-25 06:05:42.219 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.219 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.219 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.219 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.220 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.220 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.220 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc810 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.220 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc870 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.220 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc8d0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.221 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[18302] 0x103ffc008 - [webPageID=2714] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.221 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=51] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 06:05:42.221 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[18302]: [webPageID=2714, frameID=4294967302, resourceID=51] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 06:05:42.221 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[18302]: [pageID=2714, frameID=4294967302, resourceID=51 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.222 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc930 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.237 Df Grain[11792:c2d6] [com.apple.cfnetwork:h3stream] 0x139f32a18 ID=8 Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> received response, status 200 content K
+2026-12-25 06:05:42.237 Df Grain[11792:c2d6] [com.apple.CFNetwork:Default] Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> response ended
+2026-12-25 06:05:42.238 Df Grain[11792:c2d6] [com.apple.network:connection] [C2] event: client:connection_idle @143.117s
+2026-12-25 06:05:42.238 Df Grain[11792:c2d6] [com.apple.CFNetwork:Default] Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> done using Connection 2
+2026-12-25 06:05:42.239 Df Grain[11792:cf3b] [com.apple.CFNetwork:Summary] Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> summary for task success {transaction_duration_ms=97, response_status=200, connection=2, reused=1, reused_after_ms=71027, request_start_ms=4, request_duration_ms=51, response_start_ms=95, response_duration_ms=1, request_bytes=1521, request_throughput_kbps=234, response_bytes=88, response_throughput_kbps=360, cache_hit=false}
+2026-12-25 06:05:42.239 Df Grain[11792:cf3b] [com.apple.CFNetwork:Default] Task <470F0768-BCB4-4083-AFAB-A4F4A7FD74A7>.<5> finished successfully
+2026-12-25 06:05:42.239 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 7
+2026-12-25 06:05:42.239 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 7 and description: <_UIBackgroundTaskInfo: 0x132779880>: taskID = 7, taskName = com.google.backgroundPing, creationTime = 659 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x134c3a790>
+2026-12-25 06:05:42.239 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x13ac85090> (used by background task with identifier 7: <_UIBackgroundTaskInfo: 0x132779880>: taskID = 7, taskName = com.google.backgroundPing, creationTime = 659 (elapsed = 0))
+2026-12-25 06:05:42.251 Df Grain[11792:e64e] [com.apple.CFNetwork:Default] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> received response, status 200 content K
+2026-12-25 06:05:42.251 Df Grain[11792:e64e] [com.apple.CFNetwork:Default] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> done using Connection 3
+2026-12-25 06:05:42.251 Df Grain[11792:e64e] [com.apple.network:connection] [C3] event: client:connection_idle @142.916s
+2026-12-25 06:05:42.251 Df Grain[11792:e64e] [com.apple.network:connection] nw_protocol_socket_notify [C3.1.1.1:3] nw_protocol_notification_type_connection_idle is true
+2026-12-25 06:05:42.251 Df Grain[11792:e64e] [com.apple.CFNetwork:Default] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> response ended
+2026-12-25 06:05:42.252 Df Grain[11792:e64f] [com.apple.CFNetwork:Summary] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> summary for task success {transaction_duration_ms=85, response_status=200, connection=3, reused=1, reused_after_ms=71075, request_start_ms=52, request_duration_ms=0, response_start_ms=84, response_duration_ms=0, request_bytes=1258, request_throughput_kbps=40922, response_bytes=48, response_throughput_kbps=771, cache_hit=false}
+2026-12-25 06:05:42.252 Df Grain[11792:e64f] [com.apple.CFNetwork:Default] Task <93BD2FDB-5F0D-4958-B930-F730A4DD034F>.<6> finished successfully
+2026-12-25 06:05:42.252 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 8
+2026-12-25 06:05:42.252 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 8 and description: <_UIBackgroundTaskInfo: 0x13277be40>: taskID = 8, taskName = com.google.backgroundPing, creationTime = 659 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x134c38e40>
+2026-12-25 06:05:42.252 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x13ac85090> (used by background task with identifier 8: <_UIBackgroundTaskInfo: 0x13277be40>: taskID = 8, taskName = com.google.backgroundPing, creationTime = 659 (elapsed = 0))
+2026-12-25 06:05:42.252 Df Grain[11792:a37a] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x13ac85090> for task identifier: 8
+2026-12-25 06:05:42.263 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc990 - [PID=14667, throttler=0x1100e5850] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.263 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[14667] 0x1045c0008 - [webPageID=2230] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:05:42.269 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[14667]: [pageID=2230, frameID=4294967301, resourceID=152] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:05:42.269 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[14667]: [pageID=2230, frameID=4294967301, resourceID=152 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:05:42.269 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[14667]: [webPageID=2230, frameID=4294967301, resourceID=152] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:05:42.269 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[14667]: [webPageID=2230, frameID=4294967301, resourceID=152] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:05:42.269 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[14667]: [webPageID=2230, frameID=4294967301, resourceID=152] WebResourceLoader::WebResourceLoader
+2026-12-25 06:05:42.270 Df Grain[11792:a3e3] [com.apple.WebKit:Process] WebContent[14667] 0x1045c0008 - [webPageID=2230] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:05:42.271 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc990 - [PID=14667, throttler=0x1100e5850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:05:42.277 Df Grain[11792:a3e3] [com.apple.Accessibility:AXCommon] WebContent[18302] Read Per-App on Init: Smart invert = (null)
+2026-12-25 06:05:42.321 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a6318 - [pageProxyID=2713, webPageID=2714, PID=18302] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.195 firstMeaningfulPaint=0.278 domContentLoaded=0.178 loadEvent=0.213 subresourcesFinished=0.298
+2026-12-25 06:05:42.369 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[14667]: [webPageID=2230, frameID=4294967301, resourceID=152] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:05:42.369 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[14667]: [webPageID=2230, frameID=4294967301, resourceID=152] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:05:42.369 Df Grain[11792:a3e3] [com.apple.WebKit:Network] WebContent[14667]: [webPageID=2230, frameID=4294967301, resourceID=152] WebResourceLoader::didFinishResourceLoad: (length=42)
+2026-12-25 06:05:42.369 Df Grain[11792:a3e3] [com.apple.WebKit:ResourceLoading] WebContent[14667]: [pageID=2230, frameID=4294967301, resourceID=152 SubResourceLoader::didFinishLoading
+2026-12-25 06:05:42.371 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a4e18 - [pageProxyID=8, webPageID=9, PID=11813] WebPageProxy::didNavigateWithNavigationDataShared:
+2026-12-25 06:05:42.371 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a4e18 - [pageProxyID=8, webPageID=9, PID=11813] WebPageProxy::didSameDocumentNavigationForFrameViaJS: frameID=4294967297, isMainFrame=1, type=1
+2026-12-25 06:05:42.528 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[14667] [0x104610280] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:42.528 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[14667] [0x104610280] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:42.528 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11892] [0x1086f08c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:42.528 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11892] [0x1086f08c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:42.529 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11813] [0x108df0500] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:42.529 Df Grain[11792:a3e3] [com.apple.xpc:connection] WebContent[11813] [0x108df0500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:42.529 Df Grain[11792:e64e] [com.apple.xpc:connection] [0x13ac27200] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:05:42.529 Df Grain[11792:e64e] [com.apple.xpc:connection] [0x13ac27200] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:43.309 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x105338800 - WKApplicationStateTrackingView: View with page [0x1053a7818, pageProxyID=2229] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 06:05:43.309 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x132442000 (pageProxyID=2229) -[WKWebView _endLiveResize]
+2026-12-25 06:05:43.309 Df Grain[11792:a37a] [com.apple.xpc:connection] [0x13ac26bc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:05:43.309 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a7818 - [pageProxyID=2229, webPageID=2230, PID=14667] WebPageProxy::close:
+2026-12-25 06:05:43.310 Df Grain[11792:a37a] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::invalidate(1997275670)
+2026-12-25 06:05:43.310 Df Grain[11792:a37a] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::invalidate(1997275670)
+2026-12-25 06:05:43.310 Df Grain[11792:a37a] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::~VideoPresentationManagerProxy(1997275670)
+2026-12-25 06:05:43.310 Df Grain[11792:a37a] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::invalidate(1997275670)
+2026-12-25 06:05:43.310 Df Grain[11792:a37a] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::~PlaybackSessionManagerProxy(1997275670)
+2026-12-25 06:05:43.311 Df Grain[11792:a37a] [com.apple.WebKit:ProcessCapabilities] 0x1053a7818 - [pageProxyID=2229, webPageID=2230, PID=14667] WebPageProxy::setMediaCapability: clearing media capability
+2026-12-25 06:05:43.311 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::removeWebPage: webPage=0x1053a7818, pageProxyID=2229, webPageID=2230
+2026-12-25 06:05:43.311 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-12-25 06:05:43.311 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc4b0 - [PID=14667, throttler=0x1100e5850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'View is visible'
+2026-12-25 06:05:43.312 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(3, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+2026-12-25 06:05:43.312 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e57c0 - [PID=14667] WebProcessProxy::sendPrepareToSuspend: isSuspensionImminent=0
+2026-12-25 06:05:43.312 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 06:05:43.312 Df Grain[11792:a37a] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 06:05:43.312 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e57c0 - [PID=14667] WebProcessProxy::didChangeThrottleState: type=1
+2026-12-25 06:05:43.312 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e57c0 - [PID=14667] WebProcessProxy::didChangeThrottleState(Background) Taking background assertion for network process
+2026-12-25 06:05:43.312 Df Grain[11792:cf3b] [com.apple.WebKit:ProcessSuspension] 0x110170540 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Background Assertion' for process with PID=14667
+2026-12-25 06:05:43.313 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[14667]: [sessionID=1] WebProcess::prepareToSuspend: isSuspensionImminent=0, remainingRunTime=0.000586s
+2026-12-25 06:05:43.313 Df Grain[11792:a3e3] [com.apple.WebKit:ProcessSuspension] WebContent[14667] 0x10d060100 - [sessionID=1] WebProcess::releaseMemory: BEGIN
+2026-12-25 06:05:43.313 Df Grain[11792:a37a] [com.apple.WebKit:Loading] 0x1053a7818 - [pageProxyID=2229, webPageID=2230, PID=14667] WebPageProxy::destructor:
+2026-12-25 06:05:43.313 Df Grain[11792:cf3b] [com.apple.WebKit:ProcessSuspension] 0x110170540 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:05:43.314 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1100dc340 - ~ApplicationStateTracker
+2026-12-25 06:05:43.314 Df Grain[11792:a37a] [com.apple.WebKit:ViewState] 0x1100dc340 - ApplicationStateTracker::setIsInBackground: 1
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSwapping] 0x1100c82a0 - [PID=14667] WebProcessCache::canCacheProcess: Not caching process because the cache has no capacity
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::shutDown:
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::processWillShutDown:
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::processReadyToSuspend: Updating process assertion to allow suspension
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::setThrottleState: Updating process assertion type to 0 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Suspended
+2026-12-25 06:05:43.315 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::clearAssertion:
+2026-12-25 06:05:43.316 Df Grain[11792:e11a] [com.apple.WebKit:ProcessSuspension] 0x110170600 - ProcessAssertion::acquireSync Trying to take RBS assertion 'XPCConnectionTerminationWatchdog' for process with PID=14667
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::clearAssertion: Releasing near-suspended assertion
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e57c0 - [PID=14667] WebProcessProxy::didChangeThrottleState: type=0
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e57c0 - [PID=14667] WebProcessProxy::didChangeThrottleState(Suspended) Release all assertions for network process
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::didDisconnectFromProcess:
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:Process] 0x1100e57c0 - [PID=14667] WebProcessProxy::destructor:
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:BackForwardCache] WebBackForwardCache::clear
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=14667] ProcessThrottler::didDisconnectFromProcess:
+2026-12-25 06:05:43.316 Df Grain[11792:a37a] [com.apple.extensionkit:launch] Assertion for extension process 'ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 33353081-EA1F-4A5A-AA28-07E0685E5B1E]) pid: 14667' invalidated
+2026-12-25 06:05:43.318 E  Grain[11792:e11a] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSAssertionErrorDomain Code=2 "Specified target process 14667 does not exist" UserInfo={NSLocalizedFailureReason=Specified target process 14667 does not exist}>
+2026-12-25 06:05:43.318 Df Grain[11792:e11a] [com.apple.WebKit:ProcessSuspension] 0x110170600 - ProcessAssertion() Failed to grant capability Background
+2026-12-25 06:05:43.319 E  Grain[11792:e11a] [com.apple.WebKit:ProcessSuspension] 0x110170600 - ProcessAssertion::acquireSync Failed to acquire RBS assertion 'XPCConnectionTerminationWatchdog' for process with PID=14667, error: (null)
+2026-12-25 06:05:43.319 Df Grain[11792:e11a] [com.apple.WebKit:ProcessSuspension] 0x1101706c0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=14667
+2026-12-25 06:05:43.320 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=0] ProcessThrottler::invalidateAllActivities: BEGIN (foregroundActivityCount: 0, backgroundActivityCount: 0)
+2026-12-25 06:05:43.320 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100e5850 - [PID=0] ProcessThrottler::invalidateAllActivities: END
+2026-12-25 06:05:43.320 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x110170480 - ~ProcessAssertion: Releasing process assertion 'WebProcess Foreground Assertion' for process with PID=14667
+2026-12-25 06:05:43.320 E  Grain[11792:e11a] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSAssertionErrorDomain Code=2 "Specified target process 14667 does not exist" UserInfo={NSLocalizedFailureReason=Specified target process 14667 does not exist}>
+2026-12-25 06:05:43.320 Df Grain[11792:e11a] [com.apple.WebKit:ProcessSuspension] 0x1101706c0 - ProcessAssertion() Failed to grant capability Suspended
+2026-12-25 06:05:43.320 E  Grain[11792:e11a] [com.apple.WebKit:ProcessSuspension] 0x1101706c0 - ProcessAssertion::acquireSync Failed to acquire RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=14667, error: (null)
+2026-12-25 06:05:43.321 Df Grain[11792:a37a] [com.apple.xpc:connection] [0x13ac26440] invalidated after the last release of the connection object
+2026-12-25 06:05:43.321 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x110170600 - ProcessAssertion::processAssertionWasInvalidated() PID=14667
+2026-12-25 06:05:43.321 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1101706c0 - ProcessAssertion::processAssertionWasInvalidated() PID=14667
+2026-12-25 06:05:43.321 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x110170540 - ~ProcessAssertion: Releasing process assertion 'WebProcess Background Assertion' for process with PID=14667
+2026-12-25 06:05:43.321 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1101706c0 - ~ProcessAssertion: Releasing process assertion 'WebProcess NearSuspended Assertion' for process with PID=14667
+2026-12-25 06:05:43.321 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Foreground assertion for process with PID=0 was invalidated
+2026-12-25 06:05:43.322 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+2026-12-25 06:05:43.328 A  Grain[11792:e11a] (RunningBoardServices) processDidExit
+2026-12-25 06:05:43.328 Df Grain[11792:e11a] [com.apple.runningboard:process] Firing exit handlers for 14667 with context <RBSProcessExitContext| voluntary>
+2026-12-25 06:05:43.328 Df Grain[11792:e11a] [com.apple.runningboard:process] Calling process death completion block for handle [xpcservice<com.apple.WebKit.WebContent([app<com.anuragstpl.grain((null))>:11792])>{vt hash: 71395982}[uuid:33353081-EA1F-4A5A-AA28-07E0685E5B1E]{definition:com.apple.WebKit.WebContent[extension][client]}:14667]
+2026-12-25 06:05:45.139 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1101381c0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 06:05:45.139 Df Grain[11792:a37a] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 18302
+2026-12-25 06:05:45.139 Df Grain[11792:a37a] [com.apple.WebKit:ProcessSuspension] 0x1100fc1b0 - [PID=18302, throttler=0x1100e4cd0] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'

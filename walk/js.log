@@ -1,0 +1,12 @@
+"{\"banner\":\"68px\",\"top\":\"62px\",\"lcd\":\"GOLD 200\\n36 LEFT\\n\",\"video\":[0,0],\"gl\":[504,756],\"camMsg\":\"\"}"
+"clicked"
+"{\"toast\":\"\",\"thumb\":\"none\"}"
+[ios] no simulator twin for: adb shell content query --uri content://media/external/images/media --projection _display_name:relative_path:_size:width:height
+[ios] no simulator twin for: adb shell ls /sdcard/DCIM/Grain/
+[ios] no simulator twin for: adb shell for f in /sdcard/DCIM/Grain/*.jpg; do echo $f; done
+"film strip + cine"
+"clicked"
+"roll"
+EXCEPTION {"type": "object", "objectId": "{\"injectedScriptId\":8,\"id\":1}", "subtype": "error", "className": "TypeError", "description": "TypeError: null is not an object (evaluating 'document.querySelector('.cell').click')"}
+"camera"
+"settings"
