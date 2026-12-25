@@ -1,0 +1,300 @@
+12-25 03:34:08.068   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{e14b3ee com.android.systemui.emulation.pixel_7a/10014} BLOCKED
+12-25 03:34:08.068   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{58450a4 com.google.android.settings.intelligence/10118} BLOCKED
+12-25 03:34:08.073   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{29e9185 com.google.android.projection.gearhead/10123} BLOCKED
+12-25 03:34:08.073   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5b7508f com.google.android.uwb.resources/10173} BLOCKED
+12-25 03:34:08.073   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{39ed7f1 com.android.cts.ctsshim/10178} BLOCKED
+12-25 03:34:08.073   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{7330f1c com.google.android.wifi.resources/10184} BLOCKED
+12-25 03:34:08.073   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{b002725 com.google.android.wifi.dialog/10185} BLOCKED
+12-25 03:34:08.073   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{69c20fa com.google.android.apps.wallpaper/10161} BLOCKED
+12-25 03:34:08.073   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{de266ab com.google.android.odad/10122} BLOCKED
+12-25 03:34:08.074   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{7f00108 com.android.settings.auto_generated_rro_product__/10026} BLOCKED
+12-25 03:34:08.074   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5b110a1 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{ff7a672 com.google.android.apps.youtube.music/10156} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{cfb52c6 com.android.bluetoothmidiservice/10106} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{55ec287 com.android.storagemanager.auto_generated_rro_product__/10023} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{3e015cf com.google.android.cellbroadcastreceiver/10181} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{40825b4 com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{2d15dd android.auto_generated_rro_product__/10069} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5c9d552 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a288b5c com.google.android.inputmethod.latin/10141} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{55b0023 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-25 03:34:08.081   536  1256 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{fdbe920 com.google.android.apps.restore/10119} BLOCKED
+12-25 03:34:08.092  5671  5871 D zzawv   : File /data/user/0/com.anuragstpl.grain/cache/1743000482668.dex not found. No need for deletion
+12-25 03:34:08.187   536   612 D ConnectivityService: requestNetwork for uid/pid:10192/5671 activeRequest: null callbackRequest: 152 [NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 03:34:08.203   536   612 D ConnectivityService: requestNetwork for uid/pid:10192/5671 activeRequest: null callbackRequest: 154 [NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 03:34:08.207   536   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.207   536   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.207   536   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.207   536   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.209   536   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.209   536   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.209   536   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.209   536   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.grain UnderlyingNetworks: Null] ]
+12-25 03:34:08.370  5671  5899 W nuragstpl.grain: Long monitor contention with owner gads-13 (5890) at byte[] com.google.android.gms.internal.ads.zzawa.zzb(byte[], java.lang.String)(com.google.android.gms:play-services-ads@@24.4.0:11) waiters=7 in byte[] com.google.android.gms.internal.ads.zzawa.zzb(byte[], java.lang.String) for 144ms
+12-25 03:34:08.660  5671  5909 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.grain/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+12-25 03:34:08.662   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a10b2b8 com.android.cts.priv.ctsshim/10177} BLOCKED
+12-25 03:34:08.662   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{1e05891 com.android.internal.display.cutout.emulation.corner/10022} BLOCKED
+12-25 03:34:08.662   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{8a813f6 com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-25 03:34:08.662   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{be9a3f7 com.google.android.onetimeinitializer/10125} BLOCKED
+12-25 03:34:08.662   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a7a4264 com.google.android.ext.shared/10100} BLOCKED
+12-25 03:34:08.662   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{3a0eccd com.android.internal.systemui.navbar.gestural_wide_back/10004} BLOCKED
+12-25 03:34:08.665   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{7397982 com.android.virtualmachine.res/10170} BLOCKED
+12-25 03:34:08.665   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{30a8893 com.google.android.federatedcompute/10182} BLOCKED
+12-25 03:34:08.665   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5cb20d0 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-25 03:34:08.665   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{c5c88c9 com.android.carrierconfig.auto_generated_rro_vendor__/10079} BLOCKED
+12-25 03:34:08.665   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{989abce com.android.systemui.emulation.pixel_3_xl/10031} BLOCKED
+12-25 03:34:08.665   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{14b1aef com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-25 03:34:08.667   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{30979fc com.android.systemui.emulation.pixel_fold/10006} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{31be885 com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{f98b6da com.android.htmlviewer/10114} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{258770b com.google.android.health.connect.backuprestore/10176} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{17239e8 com.android.systemui.auto_generated_rro_product__/10028} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{cb78801 com.google.android.soundpicker/10136} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{75b66a6 com.google.android.marvin.talkbackoverlay/10080} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{59578e7 com.google.android.configupdater/10130} BLOCKED
+12-25 03:34:08.668   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5250c94 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-25 03:34:08.669   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{913a33d com.android.internal.emulation.pixel_6_pro/10015} BLOCKED
+12-25 03:34:08.669   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{7474732 com.android.internal.emulation.pixel_7_pro/10002} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{3b6bc83 com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{2905e00 com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{81c3639 com.android.internal.emulation.pixel_4a/10008} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{59ea47e com.android.internal.emulation.pixel_6a/10025} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{21e9ddf com.android.internal.emulation.pixel_7a/10030} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{49d5a2c com.google.android.overlay.googlewebview/10049} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{280fcf5 com.google.android.hotspot2.osulogin/10186} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{87c8a8a com.android.simappdialog/10111} BLOCKED
+12-25 03:34:08.670   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{ff938fb com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{99bed18 com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{2317371 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{90851e6 com.android.camera2/10145} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{aa0c556 com.android.systemui.auto_generated_rro_vendor__/10081} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{91869d7 com.google.android.deskclock/10153} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{2eec2c4 com.android.internal.systemui.navbar.twobutton/10017} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{babe608 com.google.android.as/10126} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{698d5ad com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{fbe0e2 com.android.systemui.emulation.pixel_3/10012} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a8fcc73 com.android.systemui.emulation.pixel_4/10037} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{3774730 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{9a1fa9 com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{cfb292e com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{510bccf com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-25 03:34:08.671   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{8c1a65c com.android.nfc.auto_generated_rro_product__/10038} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{24c0d65 com.android.printspooler/10104} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{794aa3a com.android.emergency.auto_generated_rro_product__/10041} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{90656eb com.google.android.connectivity.resources.goldfish.overlay/10076} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{af0cc48 com.android.dreams.basic/10102} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{e751ae1 com.google.android.networkstack.tethering.emulator/10019} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{1133006 com.android.providers.settings.auto_generated_rro_product__/10010} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{87176c7 com.google.android.as.oss/10120} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{f6a64f4 com.android.traceur.auto_generated_rro_product__/10009} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{f632327 com.google.android.devicelockcontroller/10190} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{3c7841d com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{1a24692 com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a84b863 com.android.internal.emulation.pixel_5/10011} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a42dc60 com.android.internal.emulation.pixel_6/10035} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{fdd4519 com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{69a39de com.android.internal.emulation.pixel_8/10036} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{d0077bf com.google.android.captiveportallogin/10113} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a695e8c com.android.musicfx/10089} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5f419d5 com.google.android.modulemetadata/10147} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{88c15ea com.google.android.markup/10134} BLOCKED
+12-25 03:34:08.672   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{f4ed0db com.android.providers.settings.auto_generated_rro_vendor__/10077} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{91609d4 com.google.android.rkpdapp/10191} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{b8f3d4a com.google.android.contacts/10155} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{c93d778 com.android.server.telecom.auto_generated_rro_product__/10029} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5697e51 com.google.android.overlay.googleconfig/10055} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{60da6b6 com.android.bips.auto_generated_rro_product__/10032} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{35f9fb7 com.google.android.apps.customization.pixel/10144} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{eaf324 com.google.android.tag/10083} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{bf6ae8d com.google.android.overlay.permissioncontroller/10005} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{92990a9 com.google.android.partnersetup/10124} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{f457842 com.google.android.apps.wallpaper.nexus/10143} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{448053 com.google.android.apps.nexuslauncher/10169} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{f761d90 com.google.android.nearby.halfsheet/10188} BLOCKED
+12-25 03:34:08.673   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{faca689 com.android.theme.font.notoserifsource/10066} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{e36d68e com.google.android.safetycenter.resources/10171} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{28cceaf com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{74782bc com.android.internal.systemui.navbar.transparent/10039} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{cb02245 com.google.android.connectivity.resources/10187} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{7cdcd9a com.android.providers.contacts.auto_generated_rro_product__/10016} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{661a6cb com.google.android.feedback/10163} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{4680ea8 com.google.android.printservice.recommendation/10108} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{2b59dc1 com.google.android.documentsui/10098} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{1ab2966 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{761e4a7 com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{8836d54 com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{e3d54fd com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{8b075f2 com.google.mainline.telemetry/10151} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{23e2443 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{2540ac0 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{98f43f9 com.android.wallpaper.livepicker/10090} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{44bff3e com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{414c19f com.android.phone.auto_generated_rro_vendor__/10078} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{fcf12ec com.google.mainline.adservices/10137} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{17726b5 com.android.imsserviceentitlement/10117} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{284d14a com.google.android.healthconnect.controller/10175} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{38dd8bb com.android.internal.emulation.pixel_2_xl/10013} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{71071d8 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{9c07931 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{8c6b816 com.android.internal.emulation.pixel_fold/10003} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{fb74597 com.android.bookmarkprovider/10115} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{206d384 com.google.android.overlay.pixelconfigcommon/10034} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{d72776d com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{56e3fa2 com.android.systemui.emulation.pixel_3a/10020} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a0a433 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{8dfa3f0 com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{e14b3ee com.android.systemui.emulation.pixel_7a/10014} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{58450a4 com.google.android.settings.intelligence/10118} BLOCKED
+12-25 03:34:08.674   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{29e9185 com.google.android.projection.gearhead/10123} BLOCKED
+12-25 03:34:08.675   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5b7508f com.google.android.uwb.resources/10173} BLOCKED
+12-25 03:34:08.675   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{39ed7f1 com.android.cts.ctsshim/10178} BLOCKED
+12-25 03:34:08.675   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{7330f1c com.google.android.wifi.resources/10184} BLOCKED
+12-25 03:34:08.677   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{b002725 com.google.android.wifi.dialog/10185} BLOCKED
+12-25 03:34:08.677   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{69c20fa com.google.android.apps.wallpaper/10161} BLOCKED
+12-25 03:34:08.677   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{de266ab com.google.android.odad/10122} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{7f00108 com.android.settings.auto_generated_rro_product__/10026} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5b110a1 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{ff7a672 com.google.android.apps.youtube.music/10156} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{cfb52c6 com.android.bluetoothmidiservice/10106} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{55ec287 com.android.storagemanager.auto_generated_rro_product__/10023} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{3e015cf com.google.android.cellbroadcastreceiver/10181} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{40825b4 com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{2d15dd android.auto_generated_rro_product__/10069} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{5c9d552 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{a288b5c com.google.android.inputmethod.latin/10141} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{55b0023 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-25 03:34:08.678   536  2408 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{fdbe920 com.google.android.apps.restore/10119} BLOCKED
+12-25 03:34:08.828  5671  5928 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.grain.  Requires 243734000 but found 231818047
+12-25 03:34:08.869  5671  5671 W pool-9-thread-6: type=1400 audit(0.0:52): avc:  granted  { execute } for  path="/data/data/com.anuragstpl.grain/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=336534 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.anuragstpl.grain
+12-25 03:34:09.002  5671  5929 D ProfileInstaller: Installing profile for com.anuragstpl.grain
+12-25 03:34:09.224  5671  5671 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: checkPermissions
+12-25 03:34:09.699  5671  5671 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 03:34:09.749  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.749  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.749  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.800  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.800  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.800  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.813  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.813  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.813  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.820  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.820  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.820  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.832  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.832  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.832  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isZoomSupported(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.861  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.861  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.861  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceSupportedFormats(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.931  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.931  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.931  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.945  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.945  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.945  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.950  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.950  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.950  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.994  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:09.994  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:09.994  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.119  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:10.119  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.119  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.143  5671  5671 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-25 03:34:10.163  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:10.163  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.163  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.171  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:10.171  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.171  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.179  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:34:10.179  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.179  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:34:10.261   460   528 I CameraService: CameraService::connect call (PID 5671 "com.anuragstpl.grain", camera ID 1) and Camera API version 2
+12-25 03:34:10.273   460   528 I Camera2ClientBase: Camera 1: Opened. Client: com.anuragstpl.grain (PID 5671, UID 10192)
+12-25 03:34:10.550  5671  5943 W nuragstpl.grain: Attempt to remove non-JNI local reference
+12-25 03:34:10.555  5671  5943 W nuragstpl.grain: Attempt to remove non-JNI local reference
+12-25 03:34:10.667  5671  5671 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 03:34:12.340  5671  5679 I nuragstpl.grain: Background concurrent copying GC freed 120928(7713KB) AllocSpace objects, 56(4552KB) LOS objects, 49% free, 6667KB/13MB, paused 38us,35us total 224.129ms
+12-25 03:34:13.966  5671  5679 I nuragstpl.grain: Background young concurrent copying GC freed 102760(3531KB) AllocSpace objects, 22(3248KB) LOS objects, 46% free, 7096KB/13MB, paused 29us,49us total 106.242ms
+12-25 03:34:15.565  5980  5980 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 03:34:15.571  5980  5980 I AndroidRuntime: Using default boot image
+12-25 03:34:15.571  5980  5980 I AndroidRuntime: Leaving lock profiling enabled
+12-25 03:34:15.678  5980  5980 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 03:34:15.746  5980  5980 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 03:34:16.568  5671  5671 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 03:34:16.963  5980  5980 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9263; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(540, 2169 - 540, 2169); boundsInWindow: Rect(540, 2169 - 540, 2169); packageName: com.anuragstpl.grain; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 03:34:16.998  5980  5980 D AndroidRuntime: Shutting down VM
+12-25 03:34:24.592   536   588 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{3d852bd com.google.android.contacts/10155} BLOCKED
+12-25 03:34:30.271  5737  5789 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-25 03:34:30.312  5671  5671 E Tauri/Console: File: http://tauri.localhost/assets/index-AMJj_v2W.js - Line 121 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 03:34:30.473  5671  5754 D nuragstpl.grain: PlayerBase::PlayerBase()
+12-25 03:34:30.535  5671  5943 W nuragstpl.grain: Attempt to remove non-JNI local reference
+12-25 03:34:32.240  5671  5684 W nuragstpl.grain: Long monitor contention with owner VideoCaptureCamera2_CameraThread (5943) at void android.hardware.camera2.impl.CameraDeviceImpl.waitUntilIdle()(CameraDeviceImpl.java:1387) waiters=0 in void android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.onResultReceived(android.hardware.camera2.impl.CameraMetadataNative, android.hardware.camera2.impl.CaptureResultExtras, android.hardware.camera2.impl.PhysicalCaptureResultInfo[]) for 888ms
+12-25 03:34:32.613   536  2203 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{16a2556 com.google.android.settings.intelligence/10118} BLOCKED
+12-25 03:34:34.811   536   588 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{d97efed com.google.android.contacts/10155} BLOCKED
+12-25 03:34:35.107  5671  5679 I nuragstpl.grain: Background concurrent copying GC freed 86668(3993KB) AllocSpace objects, 22(1920KB) LOS objects, 49% free, 7251KB/14MB, paused 28us,39us total 117.925ms
+12-25 03:34:41.258  5671  5671 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: saveToGallery
+12-25 03:34:41.405  1716  1734 I MediaProvider: Open with lower FS for /storage/emulated/0/DCIM/Grain/.pending-1798774481-GRAIN_20261225_033430.jpg. Uid: 10192
+12-25 03:34:41.464  1716  1734 D MediaProvider: Moving /storage/emulated/0/DCIM/Grain/.pending-1798774481-GRAIN_20261225_033430.jpg to /storage/emulated/0/DCIM/Grain/GRAIN_20261225_033430.jpg
+12-25 03:34:46.448  6287  6287 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 03:34:46.465  6287  6287 I AndroidRuntime: Using default boot image
+12-25 03:34:46.465  6287  6287 I AndroidRuntime: Leaving lock profiling enabled
+12-25 03:34:46.721  6287  6287 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 03:34:46.841  6287  6287 D AndroidRuntime: Calling main entry com.android.commands.content.Content
+12-25 03:34:46.901  6287  6287 D AndroidRuntime: Shutting down VM
+12-25 03:34:48.366   536   588 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{d841316 com.google.android.contacts/10155} BLOCKED
+12-25 03:34:54.435  5671  5671 E Tauri/Console: File: http://tauri.localhost/assets/index-AMJj_v2W.js - Line 121 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 03:34:54.814  5671  5943 W nuragstpl.grain: Attempt to remove non-JNI local reference
+12-25 03:34:55.829  5671  6154 W nuragstpl.grain: Long monitor contention with owner VideoCaptureCamera2_CameraThread (5943) at void android.hardware.camera2.impl.CameraDeviceImpl.waitUntilIdle()(CameraDeviceImpl.java:1387) waiters=0 in void android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.onResultReceived(android.hardware.camera2.impl.CameraMetadataNative, android.hardware.camera2.impl.CaptureResultExtras, android.hardware.camera2.impl.PhysicalCaptureResultInfo[]) for 986ms
+12-25 03:34:56.268  5671  6155 W nuragstpl.grain: Long monitor contention with owner VideoCaptureCamera2_CameraThread (5943) at void android.hardware.camera2.impl.CameraDeviceImpl.waitUntilIdle()(CameraDeviceImpl.java:1387) waiters=0 in void android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.onCaptureStarted(android.hardware.camera2.impl.CaptureResultExtras, long) for 260ms
+12-25 03:35:09.693  5671  5671 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 03:35:10.515  5671  5671 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: saveToGallery
+12-25 03:35:10.594  1716  1734 I MediaProvider: Open with lower FS for /storage/emulated/0/DCIM/Grain/.pending-1798774510-GRAIN_20261225_033454.jpg. Uid: 10192
+12-25 03:35:10.609  1716  1734 D MediaProvider: Moving /storage/emulated/0/DCIM/Grain/.pending-1798774510-GRAIN_20261225_033454.jpg to /storage/emulated/0/DCIM/Grain/GRAIN_20261225_033454.jpg
+12-25 03:35:13.892   536   588 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{97b2b93 com.google.android.contacts/10155} BLOCKED
+12-25 03:35:16.725  5671  5671 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: checkPermissions
+12-25 03:35:16.832  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:16.832  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:16.832  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:16.895  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:16.895  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:16.895  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:16.905  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:16.905  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:16.905  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:16.931  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:16.931  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:16.931  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.407  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.407  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.407  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.434  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.434  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.434  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.458  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.458  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.458  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.499  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.499  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.499  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.549  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.549  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.549  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.570  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.570  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.570  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.572  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.572  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.572  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.586  5671  5793 E cr_VideoCapture: 	at Dw0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:15)
+12-25 03:35:17.586  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.586  5671  5793 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:1)
+12-25 03:35:17.625   460  3531 I CameraService: CameraService::connect call (PID 5671 "com.anuragstpl.grain", camera ID 1) and Camera API version 2
+12-25 03:35:17.630   460  3531 I Camera2ClientBase: Camera 1: Opened. Client: com.anuragstpl.grain (PID 5671, UID 10192)
+12-25 03:35:17.802  5671  6793 W nuragstpl.grain: Attempt to remove non-JNI local reference
+12-25 03:35:17.811  5671  6793 W nuragstpl.grain: Attempt to remove non-JNI local reference
+12-25 03:35:17.991  5671  5671 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 03:35:23.924   536   588 I AppsFilter: interaction: PackageSetting{ee7b196 com.anuragstpl.grain/10192} -> PackageSetting{872e0fa com.google.android.contacts/10155} BLOCKED

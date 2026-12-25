@@ -1,0 +1,1 @@
+Row: 0 _display_name=GRAIN_20261225_033430.jpg, relative_path=DCIM/Grain/, _size=168067, width=1237, height=1856
